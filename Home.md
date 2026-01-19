@@ -18,7 +18,6 @@ This tool explores the relationship between **graph topology** and **eigenspectr
 |------|-------------|
 | [[Port-Hamiltonian-Systems]] | Mathematical framework for energy-conserving systems on graphs |
 | [[Spectral-Graph-Theory]] | Eigenvalues, eigenvectors, and their physical interpretation |
-| [[Schwenk-Spectral-Analysis]] | **NEW:** Closed-form skew-symmetric eigenvalue formulas |
 | [[Uniform-Parameter-Assumption]] | Why we use ±1 parameters and what this reveals |
 
 ### Algorithms & Methods
@@ -41,23 +40,10 @@ This tool explores the relationship between **graph topology** and **eigenspectr
 
 | Page | Description |
 |------|-------------|
+| [[Visualization-Modes]] | Displacement, Power, and Energy animation modes explained |
 | [[Graph-Universe]] | 3D spectral space visualization |
 | [[Eigenmode-Animation]] | Visualizing eigenvector oscillation patterns |
-
----
-
-## What's New
-
-### v7.26 - Schwenk Skew-Symmetric Spectral Analysis
-
-This release implements **closed-form eigenvalue formulas** for skew-symmetric adjacency matrices:
-
-- **10+ graph families** with exact formulas (paths, cycles, stars, grids, tournaments, etc.)
-- **Bipartiteness detection** with Sp(S)=i·Sp(A) relationship indicator
-- **Canonical orientation checking** before applying closed-form solutions
-- **Transitive tournament formula**: λₖ = i·cot(π(2k-1)/2n)
-
-See [[Schwenk-Spectral-Analysis]] for full details.
+| [[Phase-Diagrams]] | Power flow and energy visualization |
 
 ---
 
@@ -69,26 +55,21 @@ See [[Schwenk-Spectral-Analysis]] for full details.
 
 ---
 
-## Citation
+## Mathematical Notation
 
-If you use this tool in academic work, please cite:
+Throughout this documentation:
 
-```bibtex
-@software{zeid_rosenberg_explorer,
-  title = {Zeid-Rosenberg Eigenvalue Explorer},
-  author = {Zeid, Ashraf},
-  year = {2025},
-  version = {7.26},
-  url = {https://github.com/draazeid-git/graph-eigenvalue}
-}
-```
-
-### Key References
-
-- **Schwenk, A.J.** (1974). *Computing the Characteristic Polynomial of a Graph*. Lecture Notes in Mathematics, vol 406.
-- **van der Schaft, A. & Maschke, B.** (2014). *Port-Hamiltonian Systems on Graphs*. SIAM J. Control Optim.
-- **Brouwer, A.E. & Haemers, W.H.** (2012). *Spectra of Graphs*. Springer.
-
----
-
-**Built with ❤️ for the spectral graph theory community**
+| Symbol | Meaning |
+|--------|---------|
+| **G = (V, E)** | Graph with vertices V and edges E |
+| **n = \|V\|** | Number of vertices |
+| **m = \|E\|** | Number of edges |
+| **A** | Adjacency matrix (symmetric) |
+| **J** | Skew-symmetric adjacency matrix |
+| **B** | Incidence matrix |
+| **λᵢ** | Eigenvalue |
+| **vᵢ** | Eigenvector |
+| **ρ(G)** | Spectral radius = max\|λᵢ\| |
+| **E(G)** | Graph energy = Σ\|λᵢ\| |
+| **p** | Momentum-like (inertia) nodes |
+| **q** | Position-like (stiffness) nodes |
